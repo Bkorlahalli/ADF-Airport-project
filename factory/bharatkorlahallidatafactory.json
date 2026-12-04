@@ -1,0 +1,16 @@
+{
+	"name": "bharatkorlahallidatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ad58c969-e358-4ff1-aff1-80abf2d1dc9a",
+		"tenantId": "0e110f0a-d9e3-40a8-80a2-59170491dab2"
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"name": "bharatselfhosted",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

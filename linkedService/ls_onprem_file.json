@@ -1,0 +1,17 @@
+{
+	"name": "ls_onprem_file",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\bharatKorlahalliFiles",
+			"userId": "bharat.korlahalli@gmail.com",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI2NmFmNWEyOS05MzFlLTQ1MTQtOWFhNC1iN2M2Y2Q4MWI5OWIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "bharatselfhosted",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
