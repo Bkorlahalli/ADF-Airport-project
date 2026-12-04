@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "bharatkorlahallidatafactory"
+		},
+		"AzureSqlDatabase_password": {
+			"value": ""
+		},
+		"ls_datalake_accountKey": {
+			"value": ""
+		},
+		"ls_datalake_onprem_accountKey": {
+			"value": ""
+		},
+		"ls_onprem_file_password": {
+			"value": ""
+		},
+		"AzureSqlDatabase_properties_typeProperties_server": {
+			"value": "adfprojectbharat.database.windows.net"
+		},
+		"AzureSqlDatabase_properties_typeProperties_database": {
+			"value": "adfprojectdb"
+		},
+		"AzureSqlDatabase_properties_typeProperties_userName": {
+			"value": "adminadmin"
+		},
+		"ls_datalake_properties_typeProperties_url": {
+			"value": "https://adfbharatstorage.dfs.core.windows.net/"
+		},
+		"ls_datalake_onprem_properties_typeProperties_url": {
+			"value": "https://adfbharatstorage.dfs.core.windows.net/"
+		},
+		"ls_github_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"ls_onprem_file_properties_typeProperties_host": {
+			"value": "C:\\bharatKorlahalliFiles"
+		},
+		"ls_onprem_file_properties_typeProperties_userId": {
+			"value": "bharat.korlahalli@gmail.com"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
